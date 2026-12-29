@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alarm Clock App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>⏰ Alarm Clock</h1>
+
+        <div class="clock">
+            <h2 id="currentTime">00:00:00</h2>
+            <p id="currentDate"></p>
+        </div>
+
+        <div class="alarm-setting">
+            <h3>Set New Alarm</h3>
+
+            <input type="time" id="alarmTime">
+
+            <select id="alarmTone">
+                <option value="tone1">Classic</option>
+                <option value="tone2">Digital</option>
+                <option value="tone3">Bell</option>
+            </select>
+
+            <button id="setAlarm">Add Alarm</button>
+        </div>
+
+        <div class="alarm-list">
+            <h3>My Alarms</h3>
+            <ul id="alarmsList"></ul>
+        </div>
+
+        <div id="ringing" class="ringing">
+            <h2>⏰ Alarm is Ringing!</h2>
+            <button id="snooze">Snooze 5 Min</button>
+            <button id="dismiss">Dismiss</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
